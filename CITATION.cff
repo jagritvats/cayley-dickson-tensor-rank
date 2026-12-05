@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these verification artifacts or cite these bounds, please cite the accompanying paper (preferred-citation below)."
 title: "Upper and Lower Bounds for the Real Tensor Rank of Cayley-Dickson Multiplication via Z_2^k-Equivariant Krawczyk Certification"
 type: software
-version: "1.0.0"
-date-released: "2026-11-28"
+version: "1.1.0"
+date-released: "2026-12-05"
 license: MIT
 authors:
   - family-names: "Vats"

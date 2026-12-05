@@ -1,0 +1,106 @@
+# Clean-hardware certificate run (GCP e2-standard-4, Ubuntu 24.04, Python 3.12.3), 2026-12-05
+CERT_SHA256_BEGIN
+51cf71d97ae6a5425eb965ed7e6122914c30343194992cc19333ad531b15ecba  certify_bounds.py
+6660ec22530a7361fd047de6e61e82610c02b4c7ba46fe57df66092f55fe45d6  witness_bundle.py
+0db11cdc6caffc0db638d05ee0d6b53aa03e7318c56b6dec64c5a8a71decf5e3  requirements.txt
+CERT_SHA256_END
+2026-12-05T10:29:28.612254+00:00 cdcert-20261205-155838 cloud-init[1177]: Cloud-init v. 26.2-0ubuntu1~24.04.2 running 'modules:final' at Sat, 05 Dec 2026 10:29:28 +0000. Up 24.92 seconds.
+2026-12-05T10:29:29.194447+00:00 cdcert-20261205-155838 systemd[1]: Starting apt-news.service - Update APT News...
+2026-12-05T10:29:29.194594+00:00 cdcert-20261205-155838 systemd[1]: Starting esm-cache.service - Update the local ESM caches...
+2026-12-05T10:29:29.195265+00:00 cdcert-20261205-155838 python3[1179]: ["2026-12-05T10:29:28.936", "INFO", "ubuntupro.system", "get_cpu_info", 296, "could not open /proc/sysinfo", {}]
+2026-12-05T10:29:29.195337+00:00 cdcert-20261205-155838 python3[1179]: ["2026-12-05T10:29:28.937", "INFO", "ubuntupro.system", "get_cpu_info", 306, "could not open /sys/firmware/devicetree/base/model", {}]
+2026-12-05T10:29:29.445822+00:00 cdcert-20261205-155838 systemd[1]: apt-news.service: Deactivated successfully.
+2026-12-05T10:29:29.446446+00:00 cdcert-20261205-155838 systemd[1]: Finished apt-news.service - Update APT News.
+2026-12-05T10:29:30.221334+00:00 cdcert-20261205-155838 cloud-init[1177]: Cloud-init v. 26.2-0ubuntu1~24.04.2 finished at Sat, 05 Dec 2026 10:29:30 +0000. Datasource DataSourceGCELocal.  Up 26.58 seconds
+2026-12-05T10:29:30.886669+00:00 cdcert-20261205-155838 systemd[1]: Finished cloud-final.service - Cloud-init: Final Stage.
+2026-12-05T10:29:30.886953+00:00 cdcert-20261205-155838 google_guest_agent_manager[875]: Cloud Logging Client Error: rpc error: code = PermissionDenied desc = Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist).#012error details: name = ErrorInfo reason = IAM_PERMISSION_DENIED domain = iam.googleapis.com metadata = map[permission:logging.logEntries.create resource:projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager]#012error details: name = Unknown  desc = log_entry_errors:{key:0  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:1  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/diagnostic-log' (or it may not exist)."}}  log_entry_errors:{key:2  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:3  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:4  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:5  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:6  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:7  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:8  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:9  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:10  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:11  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:12  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:13  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:14  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:15  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:16  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:17  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:18  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:19  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:20  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:21  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:22  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:23  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:24  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}  log_entry_errors:{key:25  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/GCEGuestAgentManager' (or it may not exist)."}}
+2026-12-05T10:29:30.887484+00:00 cdcert-20261205-155838 systemd[1]: Reached target cloud-init.target - Cloud-init target.
+2026-12-05T10:29:30.898801+00:00 cdcert-20261205-155838 chronyd[1109]: Selected source 169.254.169.254 (metadata.google.internal)
+2026-12-05T10:29:32.233412+00:00 cdcert-20261205-155838 systemd[1]: esm-cache.service: Deactivated successfully.
+2026-12-05T10:29:32.233539+00:00 cdcert-20261205-155838 systemd[1]: Finished esm-cache.service - Update the local ESM caches.
+2026-12-05T10:29:32.233698+00:00 cdcert-20261205-155838 systemd[1]: esm-cache.service: Consumed 1.499s CPU time.
+2026-12-05T10:29:33.522220+00:00 cdcert-20261205-155838 google_metadata_script_runner[1148]: Cloud Logging Client Error: rpc error: code = PermissionDenied desc = Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner' (or it may not exist).#012error details: name = ErrorInfo reason = IAM_PERMISSION_DENIED domain = iam.googleapis.com metadata = map[permission:logging.logEntries.create resource:projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner]#012error details: name = Unknown  desc = log_entry_errors:{key:0  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner' (or it may not exist)."}}  log_entry_errors:{key:1  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/diagnostic-log' (or it may not exist)."}}  log_entry_errors:{key:2  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner' (or it may not exist)."}}  log_entry_errors:{key:3  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner' (or it may not exist)."}}  log_entry_errors:{key:4  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner' (or it may not exist)."}}  log_entry_errors:{key:5  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner' (or it may not exist)."}}  log_entry_errors:{key:6  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner' (or it may not exist)."}}  log_entry_errors:{key:7  value:{code:7  message:"Permission 'logging.logEntries.create' denied on resource '//logging.googleapis.com/projects/project-f4af17f7-ae57-4752-94e/logs/google_metadata_script_runner' (or it may not exist)."}}
+2026-12-05T10:29:36.569934+00:00 cdcert-20261205-155838 python3[735]: ["2026-12-05T10:29:36.569", "INFO", "ubuntupro.daemon", "main", 67, "mode: poll for pro license", {}]
+2026-12-05T10:29:37.056692+00:00 cdcert-20261205-155838 python3[735]: ["2026-12-05T10:29:37.056", "INFO", "ubuntupro.daemon.poll_for_pro_license", "poll_for_pro_license", 82, "Configured to not poll for pro license, shutting down", {}]
+2026-12-05T10:29:37.056817+00:00 cdcert-20261205-155838 python3[735]: ["2026-12-05T10:29:37.056", "INFO", "ubuntupro.daemon", "main", 76, "daemon ending", {}]
+2026-12-05T10:29:37.088694+00:00 cdcert-20261205-155838 systemd[1]: ubuntu-advantage.service: Deactivated successfully.
+                                                   2026-12-05T10:29:37.698397+00:00 cdcert-20261205-155838 systemd[1]: systemd-fsckd.service: Deactivated successfully.
+2026-12-05T10:29:37.966523+00:00 cdcert-20261205-155838 dbus-daemon[698]: [system] Activating via systemd: service name='org.freedesktop.PackageKit' unit='packagekit.service' requested by ':1.13' (uid=0 pid=1480 comm="/usr/bin/gdbus call --system --dest org.freedeskto" label="unconfined")
+2026-12-05T10:29:37.974472+00:00 cdcert-20261205-155838 systemd[1]: Starting packagekit.service - PackageKit Daemon...
+2026-12-05T10:29:37.987699+00:00 cdcert-20261205-155838 PackageKit: daemon start
+2026-12-05T10:29:38.028925+00:00 cdcert-20261205-155838 dbus-daemon[698]: [system] Successfully activated service 'org.freedesktop.PackageKit'
+2026-12-05T10:29:38.029212+00:00 cdcert-20261205-155838 systemd[1]: Started packagekit.service - PackageKit Daemon.
+2026-12-05T10:29:52.497919+00:00 cdcert-20261205-155838 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-05T10:30:00.373135+00:00 cdcert-20261205-155838 systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+2026-12-05T10:30:00.379355+00:00 cdcert-20261205-155838 systemd[1]: sysstat-collect.service: Deactivated successfully.
+2026-12-05T10:30:00.380704+00:00 cdcert-20261205-155838 systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+2026-12-05T10:30:00.972774+00:00 cdcert-20261205-155838 systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-05T10:30:14.094673+00:00 cdcert-20261205-155838 systemd[1]: Stopping systemd-binfmt.service - Set Up Additional Binary Formats...
+2026-12-05T10:30:14.103588+00:00 cdcert-20261205-155838 systemd[1]: systemd-binfmt.service: Deactivated successfully.
+2026-12-05T10:30:14.103962+00:00 cdcert-20261205-155838 systemd[1]: Stopped systemd-binfmt.service - Set Up Additional Binary Formats.
+2026-12-05T10:30:14.114437+00:00 cdcert-20261205-155838 systemd[1]: Starting systemd-binfmt.service - Set Up Additional Binary Formats...
+2026-12-05T10:30:14.121558+00:00 cdcert-20261205-155838 systemd[1]: Finished systemd-binfmt.service - Set Up Additional Binary Formats.
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ systemctl restart polkit.service
+2026-12-05T10:30:19.102220+00:00 cdcert-20261205-155838 systemd[1]: Stopping polkit.service - Authorization Manager...
+2026-12-05T10:30:19.113606+00:00 cdcert-20261205-155838 systemd[1]: polkit.service: Deactivated successfully.
+2026-12-05T10:30:19.113879+00:00 cdcert-20261205-155838 systemd[1]: Stopped polkit.service - Authorization Manager.
+2026-12-05T10:30:19.122845+00:00 cdcert-20261205-155838 systemd[1]: Starting polkit.service - Authorization Manager...
+2026-12-05T10:30:19.178487+00:00 cdcert-20261205-155838 polkitd[2950]: Started polkitd version 124
+2026-12-05T10:30:19.184609+00:00 cdcert-20261205-155838 systemd[1]: Started polkit.service - Authorization Manager.
+
+Service restarts being deferred:
+ /etc/needrestart/restart.d/dbus.service
+ systemctl restart networkd-dispatcher.service
+ systemctl restart unattended-upgrades.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+PIP_RC=0
+   ???????????????????????????????????????? 35.3/35.3 MB 48.5 MB/s eta 0:00:00
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ???????????????????????????????????????? 536.2/536.2 kB 34.4 MB/s eta 0:00:00
+Installing collected packages: mpmath, numpy, scipy
+Successfully installed mpmath-1.3.0 numpy-2.4.2 scipy-1.18.1
+Python 3.12.3
+CERT_RUN_BEGIN 2026-12-05T10:30:38Z 4 cpus model name#011: Intel(R) Xeon(R) CPU @ 2.20GHz
+2026-12-05T10:34:05.373742+00:00 cdcert-20261205-155838 systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+2026-12-05T10:34:05.521152+00:00 cdcert-20261205-155838 systemd[1]: update-notifier-download.service: Deactivated successfully.
+2026-12-05T10:34:05.521435+00:00 cdcert-20261205-155838 systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+========================================================================
+  Cayley-Dickson tensor rank bounds: standalone verifier (see paper.tex)
+========================================================================
+
+=== Lemma 3.1 / Theorem 3.2: exact integer check of the identities used in the proof of R_R(T_{A_k}) >= 2n ===
+  [PASS] n= 2: Lemma 3.1 identities hold exactly (Theorem 3.2 needs k >= 2; R_R(T_C) = 3 is classical and is not checked by this script)
+  [PASS] n= 4: Lemma 3.1 identities and skew block structure (m=2 even) hold exactly; R_R >= 8 then follows from the proof of Theorem 3.2 (not computed here)
+  [PASS] n= 8: Lemma 3.1 identities and skew block structure (m=4 even) hold exactly; R_R >= 16 then follows from the proof of Theorem 3.2 (not computed here)
+  [PASS] n=16: Lemma 3.1 identities and skew block structure (m=8 even) hold exactly; R_R >= 32 then follows from the proof of Theorem 3.2 (not computed here)
+  [PASS] n=32: Lemma 3.1 identities and skew block structure (m=16 even) hold exactly; R_R >= 64 then follows from the proof of Theorem 3.2 (not computed here)
+  Identities checked in exact integer arithmetic for n in {2, 4, 8, 16, 32}.
+
+=== Theorem 5.1: interval Krawczyk proof for sedenions, R_R(T_S) <= 90 ===
+  [PASS] Sedenion_S: rank=90, |G|=8, M=512, P=540 (group + all 12 orbit blocks G-invariant)
+    ||Y||_inf <= 791.276, ||Y*G(x_mid)||_inf <= 4.97968e-51, kappa <= 2.12441e-11, midpoint width w <= 4.909e-91, delta + kappa*(rho+w) <= 2.12441e-36 < rho=1.0e-25 (15.5s)
+
+=== Theorem 5.2: interval Krawczyk proof for trigintaduonions, R_R(T_T) <= 352 ===
+  [PASS] Trigintaduonion_T: rank=352, |G|=32, M=1024, P=1056 (group + all 11 orbit blocks G-invariant)
+    ||Y||_inf <= 248.641, ||Y*G(x_mid)||_inf <= 4.99546e-51, kappa <= 2.53618e-11, midpoint width w <= 4.909e-91, delta + kappa*(rho+w) <= 2.53618e-36 < rho=1.0e-25 (211.8s)
+
+=== Theorem 5.5: interval Krawczyk proof for octonions, R_R(T_O) <= 25 (independent re-check) ===
+  [PASS] Octonion_O: rank=25, |G|=1, M=512, P=600 (group + all 25 orbit blocks G-invariant)
+    ||Y||_inf <= 703.524, ||Y*G(x_mid)||_inf <= 4.9918e-51, kappa <= 1.48637e-11, midpoint width w <= 4.909e-91, delta + kappa*(rho+w) <= 1.48637e-36 < rho=1.0e-25 (11.6s)
+
+=== Remark 6.2 (numerical observation, not a certified bound): M_2(C)/R rank-20 candidate ===
+  [PASS] M_2(C)/R rank-20 Z_2^2-equivariant candidate: outward-rounded residual at a rational point
+    max|F(x)|_inf <= 9.5222878e-150 on the 128 orbit-representative equations (all 512 entries by G_4-invariance).
+    This is a numerical observation only: rank(J_eq) = 102 < 128, so no existence proof is attempted.
+
+========================================================================
+  All checks passed in 239.7s.

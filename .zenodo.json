@@ -1,7 +1,7 @@
 {
   "title": "Upper and Lower Bounds for the Real Tensor Rank of Cayley-Dickson Multiplication via Z_2^k-Equivariant Krawczyk Certification",
   "upload_type": "software",
-  "description": "Verification code and manuscript for bounds on the real tensor rank of multiplication in the Cayley-Dickson algebras A_k (n = 2^k). Lower bound: R_R(T_{A_k}) >= 2n for all k >= 2, proved analytically via zero-divisor confinement and a skew-symmetric Schur-complement argument; the identities used are checked in exact integer arithmetic for n <= 32. Upper bounds, proved by exact integer group-invariance checks and outward-rounded interval Krawczyk existence tests: R_R(T_S) <= 90 for the sedenions (Z_2^3-equivariant ansatz), R_R(T_T) <= 352 for the trigintaduonions (Z_2^5-equivariant ansatz), and an independent re-check of R_R(T_O) <= 25 for the octonions (Jain, arXiv:2608.16649). The paper also gives an exact 4-tensor characterization of conjugate-paired real algorithms for 2x2 complex matrix multiplication M_2(C)/R and reports, as a numerical observation that is not certified, a rank-20 candidate with outward-rounded residual below 1e-149 (rank(J_eq) = 102 < 128, so no existence proof applies). Contents: certify_bounds.py, witness_bundle.py, paper.tex, and an exploratory GPU search notebook that is not part of the certification.",
+  "description": "Verification code and manuscript for bounds on the real tensor rank of multiplication in the Cayley-Dickson algebras A_k (n = 2^k). Lower bound: R_R(T_{A_k}) >= 2n for all k >= 2, proved analytically via zero-divisor confinement and a skew-symmetric Schur-complement argument; the identities used are checked in exact integer arithmetic for n <= 32. Upper bounds, proved by exact integer group-invariance checks and outward-rounded interval Krawczyk existence tests: R_R(T_S) <= 90 for the sedenions (Z_2^3-equivariant ansatz), R_R(T_T) <= 352 for the trigintaduonions (Z_2^5-equivariant ansatz), and an independent re-check of R_R(T_O) <= 25 for the octonions (Jain, arXiv:2608.16649). The paper also gives an exact 4-tensor characterization of conjugate-paired real algorithms for 2x2 complex matrix multiplication M_2(C)/R and records a rank-20 floating-point candidate only as an uncertified numerical observation, not a bound: its Jacobian is rank-deficient (rank(J_eq) = 102 < 128), so no existence proof applies, and no claim that the rank is at most 20 is made. Contents: certify_bounds.py, witness_bundle.py, paper.tex, and an exploratory GPU search notebook that is not part of the certification.",
   "creators": [
     {
       "name": "Vats, Jagrit",
@@ -21,5 +21,6 @@
   ],
   "license": "mit",
   "access_right": "open",
-  "version": "1.0.0"
+  "version": "1.1.0",
+  "publication_date": "2026-12-05"
 }

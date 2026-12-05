@@ -14,7 +14,7 @@ This repository contains the verification code and manuscript for *"Upper and Lo
 | **Cayley–Dickson $\mathbb{A}_k$ ($k \ge 2$)** | $2^k$ | $R_{\mathbb{R}}(T_{\mathbb{A}_k}) \ge 2n$ (Thm 3.2) | — | Unital peeling gives $2n - 1$; proof uses neither associativity nor alternativity | Analytic proof in `paper.tex`; the identities it uses are checked in exact integer arithmetic for $n = 2, 4, 8, 16, 32$ |
 | **Sedenions $\mathbb{S} = \mathbb{A}_4$** | 16 | $\ge 32$ | $\le 90$ (Thm 5.1) | Lemley 160, Cariow–Cariowa 120, Jain+CD baseline 100* | Exact $\mathbb{Z}_2^3$ invariance + interval Krawczyk proof ($\kappa \le 2.42 \times 10^{-11}$) |
 | **Trigintaduonions $\mathbb{T} = \mathbb{A}_5$** | 32 | $\ge 64$ | $\le 352$ (Thm 5.2) | Cariow–Cariowa 498, Lemley 454, Jain+CD baseline 400* | Exact $\mathbb{Z}_2^5$ invariance + interval Krawczyk proof ($\kappa \le 2.43 \times 10^{-11}$) |
-| **Octonions $\mathbb{O} = \mathbb{A}_3$** | 8 | $\ge 18$ (Jain) | $\le 25$ (Thm 5.4) | Matches Jain 2026 ($\le 25$); independent re-check | Interval Krawczyk proof ($\kappa \le 1.47 \times 10^{-11}$) |
+| **Octonions $\mathbb{O} = \mathbb{A}_3$** | 8 | $\ge 18$ (Jain) | $\le 25$ (Thm 5.5) | Matches Jain 2026 ($\le 25$); independent re-check | Interval Krawczyk proof ($\kappa \le 1.47 \times 10^{-11}$) |
 
 \*"Jain+CD" is a baseline constructed in the paper by applying the Cayley–Dickson doubling formula to Jain's rank-25 octonion decomposition ($4 \times 25 = 100$, $16 \times 25 = 400$). It is not a published bound.
 
@@ -26,8 +26,8 @@ On the lower bound: numerical experiments (Remark 3.3) indicate that the $t \ge 
 
 These are reported in the paper as observations only. They are not proved bounds.
 
-- **$M_2(\mathbb{C})/\mathbb{R}$, rank 20 (Remark 6.2).** A $\mathbb{Z}_2^2$-equivariant rank-20 candidate for $2 \times 2$ complex matrix multiplication over $\mathbb{R}$ (Gauss ⊗ Strassen gives 21). The verifier checks only that the outward-rounded residual at a rational point is $< 10^{-149}$ on all 512 entries. The Jacobian is rank-deficient ($\operatorname{rank} J_{\mathrm{eq}} = 102 < 128$), so no Krawczyk existence proof applies. Theorem 6.1 (the exact 4-tensor characterization of conjugate-paired algorithms) is proved analytically.
-- **Octonions with $\mathbb{Z}_2^2$ symmetry (Remark 5.5).** Floating-point searches with a $6 \cdot 4 + 1$ orbit ansatz converged to residual $\approx 7 \times 10^{-15}$. These decompositions are not in the witness bundle and are not certified.
+- **$M_2(\mathbb{C})/\mathbb{R}$, rank 20 (Remark 6.2).** A $\mathbb{Z}_2^2$-equivariant rank-20 candidate for $2 \times 2$ complex matrix multiplication over $\mathbb{R}$ (Gauss ⊗ Strassen gives 21). The verifier checks only that the outward-rounded residual at a rational point is $< 10^{-149}$ on the 128 orbit-representative equations (the other entries follow by $G_4$-invariance); a small residual at one point does not prove that an exact decomposition exists. The Jacobian is rank-deficient ($\operatorname{rank} J_{\mathrm{eq}} = 102 < 128$), so no Krawczyk existence proof applies. Theorem 6.1 (the exact 4-tensor characterization of conjugate-paired algorithms) is proved analytically.
+- **Octonions with $\mathbb{Z}_2^2$ symmetry (Remark 5.6).** Floating-point searches with a $6 \cdot 4 + 1$ orbit ansatz converged to residual $\approx 7 \times 10^{-15}$. These decompositions are not in the witness bundle and are not certified.
 
 ---
 
@@ -42,7 +42,7 @@ The script exits with a nonzero status if any check fails. Proof checks raise ex
 
 What the script checks:
 - **Lemma 3.1 and Theorem 3.2:** exact integer verification, for $n \in \{2, 4, 8, 16, 32\}$, of the identities used in the proof (left-multiplication skew-symmetry, the involution anti-automorphism, the anticommutation identities and the skew block structure). The bound $R_{\mathbb{R}}(T_{\mathbb{A}_k}) \ge 2n$ for all $k \ge 2$ is the analytic proof in `paper.tex`. The script does not compute it.
-- **Theorems 5.1, 5.2 and 5.4:** exact integer verification that the sign-flip group $G$ is closed, that $T_{\mathbb{A}_k}$ is $G$-invariant on all $n^3$ entries, and that every orbit block is $G$-invariant. This is followed by a Krawczyk existence proof in 90-digit outward-rounded `mpmath.iv` and exact big-integer arithmetic. Floating point (LU, matrix inverse) is used only to build the rational midpoint $x_{\mathrm{mid}}$ and preconditioner $Y$, and these are not trusted. The inclusion test is $\delta + \kappa(\rho + w) < \rho$, where $w$ bounds the width of the interval enclosing the rational midpoint.
+- **Theorems 5.1, 5.2 and 5.5:** exact integer verification that the sign-flip group $G$ is closed, that $T_{\mathbb{A}_k}$ is $G$-invariant on all $n^3$ entries, and that every orbit block (including the non-free size-2 block in Theorem 5.1) is $G$-invariant. The residual is evaluated at each orbit representative as the explicit sum of all $r$ rank-1 terms, so the reduction needs only $G$-invariance (paper, Remark 4.2). This is followed by a Krawczyk existence proof in 90-digit outward-rounded `mpmath.iv` and exact big-integer arithmetic. Floating point (LU, matrix inverse) is used only to build the rational midpoint $x_{\mathrm{mid}}$ and preconditioner $Y$, and these are not trusted. The inclusion test is $\delta + \kappa(\rho + w) < \rho$, where $w$ bounds the width of the interval enclosing the rational midpoint.
 - **Remark 6.2:** the residual bound for the rank-20 $M_2(\mathbb{C})/\mathbb{R}$ candidate only.
 
 No Lean or other proof-assistant formalization is claimed.

@@ -22,7 +22,7 @@ in exact integer arithmetic or outward-rounded mpmath.iv interval arithmetic.
     Exact integer check of Z_2^5 invariance on all 32^3 = 32,768 entries and all orbit blocks,
     followed by an interval Krawczyk existence proof.
 
-  Theorem 5.4 (R_R(T_O) <= 25, octonions; matches Jain, arXiv:2608.16649):
+  Theorem 5.5 (R_R(T_O) <= 25, octonions; matches Jain, arXiv:2608.16649):
     Independent interval Krawczyk existence proof on all 512 entries.
 
   Remark 6.2 (numerical observation, NOT a certified bound):
@@ -594,7 +594,7 @@ def check_m2c_rank20_observation(m2c_seed):
     if not (max_iv_res < mp.mpf("1e-145")):
         fail(f"M2(C)/R residual too large: {max_iv_res}")
     print(f"  [PASS] M_2(C)/R rank-20 Z_2^2-equivariant candidate: outward-rounded residual at a rational point")
-    print(f"    max|F(x)|_inf <= {mp.nstr(max_iv_res, 8)} over all 512 tensor entries.")
+    print(f"    max|F(x)|_inf <= {mp.nstr(max_iv_res, 8)} on the 128 orbit-representative equations (all 512 entries by G_4-invariance).")
     print("    This is a numerical observation only: rank(J_eq) = 102 < 128, so no existence proof is attempted.")
 
 def main():
@@ -627,8 +627,8 @@ def main():
     orb_T = [(G32_T, I32, I32, I32)] * 11
     verify_equivariant_krawczyk("Trigintaduonion_T", tower[32], G32_T, orb_T, bundle["cert_pathion_352.json"])
 
-    # Theorem 5.4: independent interval Krawczyk proof for octonions O (rank <= 25, matches Jain 2026)
-    print("\n=== Theorem 5.4: interval Krawczyk proof for octonions, R_R(T_O) <= 25 (independent re-check) ===")
+    # Theorem 5.5: independent interval Krawczyk proof for octonions O (rank <= 25, matches Jain 2026)
+    print("\n=== Theorem 5.5: interval Krawczyk proof for octonions, R_R(T_O) <= 25 (independent re-check) ===")
     G1_O = [[[1 if i == j else 0 for j in range(8)] for i in range(8)]]
     I8 = [[1 if i == j else 0 for j in range(8)] for i in range(8)]
     orb_O = [(G1_O, I8, I8, I8)] * 25
