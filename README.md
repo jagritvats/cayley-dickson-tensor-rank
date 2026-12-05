@@ -1,7 +1,8 @@
 # Upper and Lower Bounds for the Real Tensor Rank of Cayley–Dickson Multiplication
 
 **Author:** Jagrit Vats (Independent Researcher, Bengaluru, India · [ORCID 0009-0007-6256-031X](https://orcid.org/0009-0007-6256-031X) · [github.com/jagritvats](https://github.com/jagritvats))  
-**Repository:** [github.com/jagritvats/cayley-dickson-tensor-rank](https://github.com/jagritvats/cayley-dickson-tensor-rank)
+**Repository:** [github.com/jagritvats/cayley-dickson-tensor-rank](https://github.com/jagritvats/cayley-dickson-tensor-rank)  
+**Archive:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24866756.svg)](https://doi.org/10.5281/zenodo.24866756) (v1.1.0)
 
 This repository contains the verification code and manuscript for *"Upper and Lower Bounds for the Real Tensor Rank of Cayley–Dickson Multiplication via $\mathbb{Z}_2^k$-Equivariant Krawczyk Certification"* (`paper.tex`). Theorem numbers below follow `paper.tex`.
 
